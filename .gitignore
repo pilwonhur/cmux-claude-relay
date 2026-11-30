@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Claude Code work logs written by sessions (global CLAUDE.md rule)
+worklog/
+
+# Example PRDs only; everything Claude creates there stays local
+sandbox/*
+!sandbox/relay-hello/
+!sandbox/relay-p2/
+sandbox/relay-hello/*
+sandbox/relay-p2/*
+!sandbox/relay-hello/PRD.md
+!sandbox/relay-p2/PRD.md
+
+# Local copies rendered for one machine
+*.local.md
